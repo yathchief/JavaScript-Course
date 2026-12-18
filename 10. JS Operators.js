@@ -167,4 +167,113 @@ document.getElementById("demo").innerHTML = 100 / 50 * 3;
 6
 
 //JavaScript Assignment//
-//JavaScript Assignment Operators//
+//The = Operator//
+let aq = 10;
+document.getElementById("demo").innerHTML = "Value of aq is: " + aq;
+//Result//
+/*
+Value of aq is: 10
+*/
+let ar = 50;
+let as = 10 + ar;
+document.getElementById("demo").innerHTML = as;
+//Result//
+60
+
+//The += Operator//
+let at = 10;
+at +=  10;
+document.getElementById('demo').innerHTML = at;
+//Result//
+20
+
+//The -= Operator//
+let au = 30;
+au -= 10;
+document.getElementById("demo").innerHTML = "Value of au is: " + au;
+//Result//
+20
+
+//The *= Operator//
+let av = 10;
+av *= 10;
+document.getElementById("demo").innerHTML = av;
+//Result//
+100
+
+//The **= Operator//
+let aw = 10;
+aw **= 10;
+document.getElementById("demo").innerHTML = aw;
+//Result//
+10000000000
+
+//The /= Operator//
+let ax = 10;
+ax /= 10;
+document.getElementById("demo").innerHTML = ax;
+//Result//
+1
+
+//The %= Operator//
+let ay = 10;
+ay %= 100;
+document.getElementById("demo").innerHTMl = ay;
+//Result//
+10
+
+//String Assignment//
+//The = Operator//
+let az = "Hello";
+document.getElementById("demo").innerHTML = az;
+//Result//
+/*
+Hello
+*/
+
+//The += Operator//
+let ba = "Hello"; text += " World";
+document.getElementById("demo").innerHTML = ba;
+//Reuslt//
+/*
+Hello World
+*/
+
+//The &&= Operator//
+let bb = true;
+let bc = bb &&= 10;
+document.getElementById("demo").innerHTML = "Value of bc ic: " + bc;
+//Result//
+/*
+Value of bc is: 10
+*/
+let bd = false;
+let be = be &&= 10;
+document.getElementById("demo").innerHTML = "Value of be is: " + be;
+//Result//
+/*
+false
+*/
+let bf = 1;
+let bg = bg &&= 10;
+document.getElementById("demo").innerHTML = "Value of bg is: " + bg;
+//Result//
+/*
+Value of bg is: 10
+*/
+let bh = undefined;
+let bi = bi &&= 10;
+document.getElementById("demo").innerHTML = "Value of bi is: " + bi;
+//Result//
+/*
+Value of bi is: undefined
+*/
+let bj = null;
+let bk = bi &&= 10;
+document.getElementById("demo").innerHTML = "Value of bk is: " + bk;
+//Result//
+/*
+Value of bi is: null
+*/
+
+//The ||= Operator//
