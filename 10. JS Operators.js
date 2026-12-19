@@ -269,7 +269,7 @@ document.getElementById("demo").innerHTML = "Value of bi is: " + bi;
 Value of bi is: undefined
 */
 let bj = null;
-let bk = bi &&= 10;
+let bk = bk &&= 10;
 document.getElementById("demo").innerHTML = "Value of bk is: " + bk;
 //Result//
 /*
@@ -277,3 +277,73 @@ Value of bi is: null
 */
 
 //The ||= Operator//
+let bl = true;
+let bm = bl ||= 10;
+document.getElementById("demo").innerHTML = "Value of bm is: " + bm;
+//Result//
+/*
+Value of bm is: true
+*/
+let bn = null;
+let bo = bn ||= 10;
+document.getElementById("demo").innerHTML = "Value of bo is: " + bo;
+//Result//
+/*
+Value of bo is: 10
+*/
+let bp = undefined;
+let bq = bp ||= 10;
+document.getElementById("demo").innerHTML = "Value of bq is: " + bq;
+//Result//
+/*
+Value of bq is: 10
+*/
+
+//The ??= Operator//
+let br;
+br ??= 10;
+document.getElementById("demo").innerHTML = "br is: " + br;
+//Result//
+/*
+br is: 10
+*/
+let bs = 0;
+bs ??= 10;
+document.getElementById("demo").innerHTML = "bs is: " + bs;
+//Result//
+/*
+bs is: 0
+*/
+let bt = null;
+bt ??= 10;
+document.getElementById("demo").innerHTML = "bt is: " + bt;
+//Result//
+/*
+bt is: 10
+*/
+let bu = undefined;
+bu ??= 10;
+document.getElementById("demo").innerHTML = "bu is: " + bu;
+//Result//
+/*
+x is: 10
+*/
+let bv = 10;
+let bw = 20
+bw ??= 10;
+document.getElementById("demo").innerHTML = "bw is: " + bw;
+//Result//
+/*
+bw is: 10
+*/
+
+//The Spread (...) Operator//
+let text = "12345";
+let min = Math.min(...text);
+let max = Math.max(...text);
+document.getElementById("demo").innerHTML = "Minimum is: " + min + "<br>Maximum is: " + max;
+//Result//
+/*
+Minimum is: 1
+Maximum is: 5
+*/
