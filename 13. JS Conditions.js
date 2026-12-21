@@ -1,3 +1,13 @@
+//Parameters//
+/*
+Parameter----------Description
+condition	    Required. The condition to be tested. An expression that evaluates to true or false.
+?	            Required. The operator separating the condition from the expressions.
+expression1	    Required. The value to return if the condition is true.
+:	            Required. The operator separating the expressions.
+expression2	    Required. The value to return if the condition is false.
+*/
+
 //JavaScript if//
 //The JavaScript if Statement//
 let age = 18;
@@ -70,3 +80,36 @@ document.getElementById("demo").innerHTML = greeting1;
 Good evening
 */
 //The else if Statement Math.random()//
+let text3;
+if (Math.random() < 0.5) {
+    text = "<a href='https://www.google.com'>Visit Google</a>"
+} else {
+    text = "<a herf='https://wwf.org'>Visit WWF</a>"
+}
+document.getElementById("demo").innerHTML = text3;
+//Result//
+/*
+Visit WWF
+*/
+
+//The JavaScript Ternary Operator//
+let age3 = 16;
+let text4 = (age < 18) ? "Minor" : "Adult";
+document.getElementById("demo").innerHTML = text4;
+//Result//
+/*
+Minor
+*/
+//Using the ternary operator//
+let price = 10;
+let isMember = true;
+let discount = isMember ? 0.2 : 0;
+let total = 10 - (price * discount)
+document.getElementById("demo").innerHTML = "The price is " + total;
+//Result//
+/*
+The price is 8
+*/
+
+//JavaScript Switch Statement//
+//Switch Control Flow//
