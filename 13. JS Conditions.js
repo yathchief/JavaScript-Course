@@ -199,3 +199,138 @@ No value found
 
 //JavaScript Booleans//
 //The Boolean Data Type//
+let b = 10;
+document.getElementById("demo").innerHTML = (x == 8 );
+//Result//
+/*
+fasle
+*/
+let c = 10;
+document.getElementById("demo").innerHTML = (x != 8 );
+//Result//
+/*
+true
+*/
+
+//Use Case: if .. else//
+const hour1 = new Date().getHours();
+let greeting2;
+if (hour < 18) {
+    greeting = "Good day!";
+} else {
+    greeting = "Good evening!";
+}
+document.getElementById("demo").innerHTML = greeting;
+//Result//
+/*
+Good day!
+*/
+
+//Loops//
+let text7 = "";
+let d = 1;
+while (i < 10) {
+    text += d;
+    i++;
+}
+document.getElementById("demo").innerHTML = text7;
+//Result//
+123456789
+
+//The Boolean() Function//
+document.getElementById("demo").innerHTML = Boolean(10 > 9);
+//Result//
+/*
+true
+*/
+//The Boolean() Function shorthand//
+document.getElementById("demo").innerHTML = (10 > 9);
+//Result//
+/*
+true
+*/
+
+//Everything With a "Value" is True//
+document.getElementById("demo").innerHTML =
+"100 is " + Boolean(100) + "<br>" +
+"3.14 is " + Boolean(3.14) + "<br>" +
+"-15 is " + Boolean(-15) + "<br>" +
+'"Hello" is ' + Boolean("Hello") + "<br>" +
+"'false' is " + Boolean('false') + "<br>" +
+"(1 + 7 + 3.14) is " + Boolean(1 + 7 + 3.14)  + "<br>" +
+"[ ] is  " + Boolean([ ])  + "<br>" +
+"{ } is  " + Boolean({ });
+//Result//
+/*
+100 is true
+3.14 is true
+-15 is true
+"Hello" is true
+'false' is true
+(1 + 7 + 3.14) is true
+[ ] is true
+{ } is true
+*/
+
+//Everything Without a "Value" is False//
+let e = 0;
+document.getElementById("demo").innerHTML = Boolean(e);
+//Result//
+/*
+false
+*/
+//value of -0 (minus zero) is false//
+let f = -0;
+document.getElementById("demo").innerHTML = Boolean(f);
+//Result//
+/*
+false
+*/
+//value of "" (empty string) is false//
+let g = "";
+document.getElementById("demo").innerHTML = Boolean("");
+//Result//
+/*
+false
+*/
+//value of undefined is false//
+let h;
+document.getElementById("demo").innerHTML = Boolean(h);
+//Result//
+/*
+false
+*/
+//value of null is false//
+let i = null;
+document.getElementById("demo").innerHTML = Boolean(i);
+//Result//
+/*
+false
+*/
+//value of false is (you guessed it) false//
+let j = false;
+document.getElementById("demo").innerHTML = Boolean(j);
+//Result//
+/*
+false
+*/
+//value of NaN is false//
+let k = 10 / "Hello";
+document.getElementById("demo").innerHTML = Boolean(k);
+//Result//
+/*
+false
+*/
+
+//JavaScript Booleans as Objects//
+let l = false; // l is a boolean
+let m = new Boolean(false); // m is an object
+document.getElementById("demo").innerHTML = typeof l + "<br>" + typeof m;
+//Result//
+/*
+boolean
+object
+*/
+
+//JavaScript Logical Operators//
+//JavaScript Logical AND//
