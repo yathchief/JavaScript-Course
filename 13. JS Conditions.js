@@ -334,3 +334,41 @@ object
 
 //JavaScript Logical Operators//
 //JavaScript Logical AND//
+let n = 6;
+let o = 3;
+document.getElementById("demo").innerHTMl = 
+(n < 20 && o > 1) + "<br>" + (n <10 && o < 1);
+//Result//  
+/*
+true
+false
+*/
+
+//JavaScript Logical OR//
+let p = 6;
+let q = -3;
+let r = (x > 0 || q > 0);
+document.getElementById("demo").innerHTML = r;
+//Result//
+/*
+true
+*/
+
+//JavaScript Logical NOT//
+document.getElementById("demo").innerHTML = (5 == 8);
+document.getElementById("demo").innerHTML = !(5 == 8);
+//Result//
+/*
+false
+true
+*/
+
+//The Nullish Coalescing Operator (??)//
+let name = null;
+let text8 = "missing";
+let result = name ?? text;
+document.getElementById("demo").innerHTML = "The name is " + result;
+//Result//
+/*
+The name is missing
+*/
