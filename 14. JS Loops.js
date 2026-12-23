@@ -305,3 +305,109 @@ document.getElementById("demo").innerHTML = text16;
 
 //Continue to Labelname//
 //Continue to loop1//
+let text17 = "";
+loop1: for (let j = 1; j < 5; j++) {
+  loop2: for (let i = 1; i < 5; i++)
+  {
+    if (i === 3) { continue loop1; }
+    text += i + "<br>";
+  }
+}
+document.getElementById("demo").innerHTML = text;
+//Result//
+1
+2
+1
+2
+1
+2
+1
+2
+//Continue to loop2//
+let text18 = "";
+
+loop1: for (let j = 1; j < 5; j++) {
+  loop2: for (let i = 1; i < 5; i++) {
+    if (i === 3) { continue loop2; }
+    text += i + "<br>";
+  }
+}
+document.getElementById("demo").innerHTML = text;
+//Result//
+1
+2
+4
+1
+2
+4
+1
+2
+4
+1
+2
+4
+
+//JavaScript Control Flow//
+//Default Flow//
+let l = 10;
+let m = 20;
+let n = l + m;
+document.getElementById("demo").innerHTML = "The value of n is " + n;
+//Resutlt//
+/*
+The value of n is 30
+*/
+
+//Conditional Control Flow//
+let age = 18;
+let text19 = "Unknown"
+if (age >= 18) {
+  text = "Adult";
+} else {
+  text = "Minor";
+}
+document.getElementById("demo").innerHTML = "The group is " + text19;
+//Result//
+/*
+The group is Adult
+*/
+
+//Loops (Repetition Control Flow)//
+let text20 = "";
+for (let i = 0; i < 5; i++) {
+  text += "The number is " + i + "<br>";
+}
+document.getElementById("demo").innerHTML = text20;
+//Result//
+/*
+The number is 0
+The number is 1
+The number is 2
+The number is 3
+The number is 4
+*/
+
+//Jump Statements//
+let text21 = "";
+for (let i =0; i < 10; i++) {
+  if (i === 3) { break;}
+  text += "The number is " + i + "<br>";
+}
+document.getElementById("demo").innerHTML = text21;
+//Result//
+/*
+The number is 0
+The number is 1
+The number is 2
+*/
+
+//Function Flow//
+function myFunction(p1, p2) {
+  return p1 * p2;
+}
+let result = myFunction(4, 3);
+document.getElementById("demo").innerHTML = "The result is " + result;
+//Result//
+/*
+The result is: 12
+*/
