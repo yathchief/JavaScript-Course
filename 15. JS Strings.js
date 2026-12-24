@@ -263,3 +263,20 @@ Cannot assign to read only property '0' of string 'HELLO WORLD'
 */
 
 //JavaScript String concat()//
+let text18 = "Hello";
+let text19 = "World!";
+let text20 = text18.concat(" ",text19);
+document.getElementById("demo").innerHTML = text20;
+//Result//
+/*
+Hello Worl!
+*/
+
+//JavaScript String slice()//
+let text21 = "Apple, Banana, Cherry";
+let part = text.slice(7,13);
+document.getElementById("demo").innerHTMl = part;
+//Result//
+/*
+Banana
+*/
