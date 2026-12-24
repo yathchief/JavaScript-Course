@@ -274,9 +274,313 @@ Hello Worl!
 
 //JavaScript String slice()//
 let text21 = "Apple, Banana, Cherry";
-let part = text.slice(7,13);
+let part = text21.slice(7,13);
 document.getElementById("demo").innerHTMl = part;
 //Result//
 /*
 Banana
 */
+//The slice() Method//
+let text22 = "Apple, Banana, Cherry";
+let part1 = text22.slice(7)
+document.getElementById("demo").innerHTML = part1;
+//Result//
+/*
+Banana
+Cherry
+*/
+//The slice(-) Method//
+let text23 = "Apple, Banana, Cherry";
+let part2 = text23.slice(-12)
+document.getElementById("demo").innerHTML = part2;
+//Result//
+/*
+Banana
+Cherry
+*/
+//The slice(-,-) Method//
+let text24 = "Apple, Banana, Cherry";
+let part3 = text24.slice(-12)
+document.getElementById("demo").innerHTML = part3;
+//Result//
+/*
+Banana
+*/
+
+//JavaScript String substring()//
+let str = "Apple, Banana, Cherry";
+document.getElementById("demo").innerHTML = str.substring(7,13);
+//Result//
+/*
+Banana
+*/
+
+//JavaScript String substr()//
+let str1 = "Apple, Banana, Kiwi";
+document.getElementById("demo").innerHTML = str1.substr(7,6);
+//Result//
+/*
+Banana
+*/
+
+//JavaScript String toUpperCase()// (Use with html)
+/*
+<button onclick="myFunction()">Try it</button>
+<p id="demo">Hello World!</p>
+*/
+function myFuntion () {
+  let text25 = document.getElementById("demo").innerHTML;
+  document.getElementById("demo").innerHTML = text25.toUpperCase();
+}
+//Result//
+/*
+HELLO WORLD!
+*/
+
+//JavaScript String toLowerCase()// (Use with html)
+/*
+<button onclick="myFunction()">Try it</button>
+<p id="demo">Hello World!</p>
+*/
+function myFunction() {
+  let text26 = document.getElementById("demo").innerHTML;
+  document.getElementById("demo").innerHTML = text26.toLowerCase();
+}
+//Result//
+/*
+hello world!
+*/
+
+//JavaScript String isWellFormed()(True)// (Use with html)
+/*
+<p>isWellFormed() returns true if a string is well formed.</p>
+<p id="demo"></p>
+*/
+let text27 = "Hello world!";
+let result = text27.isWellFormed();
+document.getElementById("demo").innerHTML = result;
+//Result//
+/*
+isWellFormed() returns true if a string is well formed.
+true
+*/
+//JavaScript String isWellFormed()(False)// (Use with html)
+/*
+<p>isWellFormed() returns true if a string is well formed.</p>
+<p id="demo"></p>
+*/
+let text28 = "Hello world \uD800";
+let result1 = text28.isWellFormed();
+document.getElementById("demo").innerHTML = result;
+//Result//
+/*
+isWellFormed() returns true if a string is well formed.
+false
+*/
+//JavaScript String isWellFormed()(character U+FFFD)// (Use with html)
+/*
+<p>toWellFormed() returns a new string where all "lone surrogates" are replaced with the Unicode replacement character U+FFFD.</p>
+<p id="demo"></p>
+*/
+let text29 = "Hello world \uD800";
+let result2 = text29.toWellFormed();
+document.getElementById("demo").innerHTML = result;
+//Result//
+/*
+toWellFormed() returns a new string where all "lone surrogates" are replaced with the Unicode replacement character U+FFFD.
+Hello world �
+*/
+
+//JavaScript String trim()//
+let text30 = "     Hello World!     ";
+let text31 = text30.trim();
+document.getElementById("demo").innerHTML =
+"Length text30 = " + text30.length + "<br>Length text31 = " + text31.length;
+//Result//
+/*
+Length text30 = 22
+Length text31 = 12
+*/
+
+//JavaScript String trimStart()//
+let text32 = "     Hello World!     ";
+let text33 = text32.trimStart();
+document.getElementById("demo").innerHTML =
+"Length text32 = " + text32.length + "<br>Length text33 = " + text33.length;
+//Result//
+/*
+Length text32 = 22
+Length text33 = 17
+*/
+
+//JavaScript String trimEnd()//
+let text34 = "     Hello World!     ";
+let text35 = text34.trimEnd();
+document.getElementById("demo").innerHTML =
+"Length text34 = " + text34.length + "<br>Length text35 = " + text35.length;
+//Result//
+/*
+Length text34 = 22
+Length text35 = 17
+*/
+
+//JavaScript String padStart()(Pad a string with "0" until it reaches the length 4)// (Use with html)
+/*
+<p>The padStart() method pads a string from the start.</p>
+<p>It pads the string with another string (multiple times) until it reaches a given length.</p>
+<p id="demo"></p>
+*/
+let text36 = "5";
+text36 = text36.padStart(4,"0");
+document.getElementById("demo").innerHTML = text;
+//Result//
+/*
+The padStart() method pads a string from the start.
+It pads the string with another string (multiple times) until it reaches a given length.
+0005
+*/
+//JavaScript String padStart()(Pad a string with "x" until it reaches the length 4)// (Use with html)
+/*
+<p>The padStart() method pads a string from the start.</p>
+<p>It pads the string with another string (multiple times) until it reaches a given length.</p>
+<p id="demo"></p>
+*/
+let text37 = "5";
+document.getElementById("demo").innerHTML = text37.padStart(4,"x");
+//Result//
+/*
+The padStart() method pads a string from the start.
+It pads the string with another string (multiple times) until it reaches a given length.
+xxx5
+*/
+
+//JavaScript String padEnd()// (Use with html)
+/*
+<p>The padEnd() method pads a string at the end.</p>
+<p>It pads the string with another string (multiple times) until it reaches a given length.</p>
+<p id="demo"></p>
+*/
+let text38 = "5";
+text38 = text38.padEnd(4,"0");
+document.getElementById("demo").innerHTML = text38;
+//Result//
+/*
+The padEnd() method pads a string at the end.
+It pads the string with another string (multiple times) until it reaches a given length.
+5000
+*/
+//JavaScript String padEnd() (Pad a string with "x")// (Use with html)
+/*
+<p>The padEnd() method pads a string at the end.</p>
+<p>It pads the string with another string (multiple times) until it reaches a given length.</p>
+<p id="demo"></p>
+*/
+let text39 = "5";
+document.getElementById("demo").innerHTML = text39.padEnd(4,"x");
+//Result//
+/*
+The padEnd() method pads a string at the end.
+It pads the string with another string (multiple times) until it reaches a given length.
+5xxx
+*/
+//JavaScript String padEnd() (numb.toString())// (Use with html)
+/*
+<p>The padEnd() method pads a string at the end.</p>
+<p>It pads the string with another string (multiple times) until it reaches a given length.</p>
+<p id="demo"></p>
+*/
+let numb = 5;
+let text40 = numb.toString();
+document.getElementById("demo").innerHTML = text40.padEnd(4,"x");
+//Result//
+/*
+The padEnd() method pads a string at the end.
+It pads the string with another string (multiple times) until it reaches a given length.
+5xxx
+*/
+
+//JavaScript String repeat()//
+let text41 = "Hello world!";
+let result3 = text.repeat(2);
+document.getElementById("demo").innerHTML = result;
+//Result//
+/*
+Hello world!Hello world!
+*/
+
+//Replacing String Content// (Use with html)
+/*
+<p>Replace "Microsoft" with "Google" in the paragraph below:</p>
+<button onclick="myFunction()">Try it</button>
+<p id="demo">Please visit Microsoft!</p>
+*/
+function myFuntion () {
+  let text42 = document.getElementById("demo").innerHTML;
+  document.getElementById("demo").innerHTML =
+  text42.replace("Microsoft","Google");
+}
+
+//JavaScript String ReplaceAll()//
+let text43 = "I love cats. Cats are very easy to love. Cats are very popular."
+text43 = text43.replaceAll("Cat","Dog");
+text43 = text43.replaceAll("cats","dogs");
+document.getElementById("demo").innerHTML = text43;
+//Result//
+/*
+I love dogs. Dogs are very easy to love. Dogs are very popular.
+*/
+//JavaScript String ReplaceAll() (/Cats/g)//
+let text44 = "I love cats. Cats are very easy to love. Cats are very popular";
+text44 = text44.replaceAll(/Cats/g,"Dogs");
+text44 = text44.replaceAll(/cats/g,"dogs");
+document.getElementById("demo").innerHTML = text44;
+//Result//
+/*
+I love dogs. Dogs are very easy to love. Dogs are very popular
+*/
+
+//JavaScript String split("")//
+let text45 = "Hi fox!";
+const myArr = text.split("");
+document.getElementById("demo").innerHTML = JSON.stringify(myArr);
+//Result//
+/*
+["H","i"," ","f","o","x","!"]
+*/
+//JavaScript String split(" ")//
+let text46 = "The quick brown fox.";
+const myArr1 = text46.split(" ");
+document.getElementById("demo").innerHTML = JSON.stringify(myArr1);
+//Result//
+/*
+["The","quick","brown","fox."]
+*/
+//JavaScript String split()//
+let text47 = "The quick brown fox.";
+const myArr2 = text47.split();
+
+document.getElementById("demo").innerHTML = JSON.stringify(myArr2);
+//Result//
+/*
+["The quick brown fox."]
+*/
+//JavaScript String split() (Family emoji)//
+const text48 = "👨‍👩‍👧‍👦";
+const myArr3 = [...text48];
+document.getElementById("demo").innerHTML = JSON.stringify(myArr3);
+//Result//
+/*
+["👨","‍","👩","‍","👧","‍","👦"]
+*/
+//JavaScript String split() (Family emoji keeps them together)//
+const text49 = "👨‍👩‍👧‍👦";
+const segmenter = new Intl.Segmenter("en", { granularity: "grapheme" });
+const myArr4 = Array.from(segmenter.segment(text49)).map(s => s.segment);
+document.getElementById("demo").innerHTML = JSON.stringify(myArr4);
+//Result//
+/*
+["👨‍👩‍👧‍👦"]
+*/
+
+//JavaScript String Search//
+//JavaScript String indexOf()//
