@@ -584,3 +584,112 @@ document.getElementById("demo").innerHTML = JSON.stringify(myArr4);
 
 //JavaScript String Search//
 //JavaScript String indexOf()//
+let text50 = "Please locate where 'locate occurs!";
+let index = text50.indexOf("locate");
+document.getElementById("demo").innerHTML= index;
+//Result//
+7
+
+//JavaScript String lastIndexOf()//
+let text51 = "Please locate where 'locate' occurs!";
+let index1 = text51.lastIndexOf("locate");
+document.getElementById('demo').innerHTMl = index1;
+//Result//
+21
+//text is not found//
+let text52 = "Please locate where 'locate' occurs!";
+let index2 = text52.indexOf("Adam");
+document.getElementById("demo").innerHTML = index2;
+//Result//
+-1
+let text53 = "Please locate where 'locate' occurs!";
+let index3 = text53.indexOf("locate",15);
+document.getElementById("demo").innerHTML = index3;
+//Result//
+21
+
+//JavaScript String search()//
+let text54 = "Please locate where 'locate' occurs!";
+let index4 = text54.search("locate");
+document.getElementById("demo").innerHTML = index4;
+//Result//
+7
+let text55 = "Please locate where 'locate' occurs!";
+let index5 = text55.search(/locate/);
+document.getElementById("demo").innerHTML = index5;
+//Result//
+7
+
+//JavaScript String match()//
+let text56 = "The rain in Spain stays mainly in the plain";
+const myArr5 = text56.match("ain");
+document.getElementById("demo").innerHTML = myArr5.length + " " + myArr5;
+//Result//
+/*
+1 ain
+*/
+let text57 = "The rain in Spain stays mianly in the plain";
+const myArr6 = text58.match(/anin/);
+document.getElementById("demo").innerHTML = myArr6.length + " " + myArr6;
+//Result//
+/*
+1 ain
+*/
+let text58 = "The rain in Spain stays mainly in the plain";
+const myArr7 = text58.match(/ain/g);
+document.getElementById("demo").innerHTML = myArr7.length + " " + myArr7;
+/*
+3 ain,ain,ain
+*/
+let text59 = "The rain in Spain stays mainlt in the plain";
+const myArr8 = text59.match(/ain/gi);
+document.getElementById("demo").innerHTML = myArr8.length + " " + myArr8;
+//Result//
+/*
+4 ain,AIN,ain,ain
+*/
+
+//JavaScript String matchAll()//
+let text60 = "I love cats. Cats are very easy to love. Cats are very popular."
+const iterator = text60.match("Cats");
+document.getElementById("demo").innerHTML = Array.from(iterator);
+//Result//
+/*
+Cats,Cats
+*/
+let text61 = "I love cats. Cats are very easy to love. Cats are very popular."
+const iterator1 = text.matchAll(/Cats/g);
+document.getElementById("demo").innerHTML = Array.from(iterator1);
+//Result//
+/*
+Cats,Cats
+*/
+let text62 = "I love cats. Cats are very easy to love. Cats are very popular."
+const iterator2 = text.matchAll(/Cats/gi);
+document.getElementById("demo").innerHTML = Array.from(iterator2);
+//Result//
+/*
+cats,Cats,Cats
+*/
+
+//JavaScript String includes()//
+let text63 = "Hello world, welcome to the universe.";
+document.getElementById("demo").innerHTML = text63.includes("world");
+//Result//
+/*
+true
+*/
+let text64 = "Hello world, welcome to the universe.";
+document.getElementById("demo").innerHTML = text.includes("world",12);
+//Result//
+/*
+false
+*/
+
+//JavaScript String startsWith()//
+let text65 = "Hello world, welcome to the universe.";
+document.getElementById("demo").innerHTML = text65.startsWith("Hello");
+//Result//
+/*
+true
+*/
