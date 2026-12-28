@@ -135,3 +135,42 @@ document.getElementById("demo").innerHTML = typeof aq;
 number
 
 //Infinity//
+let myNumber = 2;
+let txt = " ";
+while (myNumber != Infinity) {
+    myNumber = myNumber * myNumber;
+    txt = txt + myNumber + "<br>";
+}
+document.getElementById("demo").innerHTML = txt;
+//Result//
+/*
+4
+16
+256
+65536
+4294967296
+18446744073709552000
+3.402823669209385e+38
+1.157920892373162e+77
+1.3407807929942597e+154
+Infinity
+*/
+let ar = 2/0;
+let as = -2/0;
+document.getElementById("demo").innerHTML = ar + "<br>" + as;
+//Result//
+/*
+Infinity
+-Infinity
+*/
+document.getElementById("demo").innerHTML = typeof Infinity;
+//Result//
+/*
+number
+*/
+
+//Hexadecimal//
+let at = 0xFF;
+document.getElementById("demo").innerHTML = "0xFF = " + at;
+//Result//
+0xFF = 255
