@@ -174,3 +174,35 @@ let at = 0xFF;
 document.getElementById("demo").innerHTML = "0xFF = " + at;
 //Result//
 0xFF = 255
+let myNumber1 = 32;
+document.getElementById("demo").innerHTML =
+"Decimal 32 = " + "<br><br>" + 
+"Hexatrigesimal (base 36): " + myNumber1.toString(36) + "<br>" +
+"Duotrigesimal (base 32): " + myNumber1.toString(32) + "<br>" +
+"Hexadecimal (base 16): " + myNumber1.toString(16) + "<br>" +
+"Duodecimal (base 12): " + myNumber1.toString(12) + "<br>" +
+"Decimal (base 10): " + myNumber1.toString(10) + "<br>" +
+"Octal (base 8): " + myNumber1.toString(8) + "<br>" +
+"Binary (base 2): " + myNumber1.toString(2);
+//Result//
+/*
+Decimal 32 =
+Hexatrigesimal (base 36): w
+Duotrigesimal (base 32): 10
+Hexadecimal (base 16): 20
+Duodecimal (base 12): 28
+Decimal (base 10): 32
+Octal (base 8): 40
+Binary (base 2): 100000
+*/
+
+//JavaScript Numbers as Objects//
+let au = 123;
+let av = new Number(123);
+document.getElementById("demo").innerHTML = typeof au + "<br>" + typeof av;
+//Result//
+/*
+number
+object
+*/
+
