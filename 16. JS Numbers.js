@@ -205,4 +205,301 @@ document.getElementById("demo").innerHTML = typeof au + "<br>" + typeof av;
 number
 object
 */
+//using the == operator//
+let aw = 500;
+let ax = new Number(500);
+document.getElementById("demo").innerHTML = (aw == ax);
+//Result//
+/*
+true
+*/
+//using the === operator//
+let ay = 500;
+let az = new Number(500);
+document.getElementById("demo").innerHTML = (ay === az);
+//Result//
+/*
+false
+*/
 
+//JavaScript Number Methods//
+//The toString() Method//
+let ba = 123;
+document.getElementById("demo").innerHTML = x.toString() + "<br>" + (123).toString() + "<br>" + (100 + 23).toString();
+//Result//
+123
+123
+123
+let bb = 123;
+let text = x.toString(2);
+document.getElementById("demo").innerHTMl = text;
+//Result//
+1111011
+
+//The toExponential() Method
+let bc = 9.656;
+document.getElementById("demo").innerHTML = 
+x.toExponential() + "<br>" +
+x.toExponential(2) + "<br>" +
+x.toExponential(4) + "<br>" +
+x.toExponential(6);
+//Result//
+9.656e+0
+9.66e+0
+9.6560e+0
+9.656000e+0
+
+//The toFixed() Method//
+let bd = 9.656;
+document.getElementById("demo").innerHTML = 
+x.toFixed(0) + "<br>" +
+x.toFixed(2) + "<br>" +
+x.toFixed(4) + "<br>" +
+x.toFixed(6);
+//Result//
+10
+9.66
+9.6560
+9.656000
+
+//Thr toPrecison() Method//
+let be = 9.656;
+document.getElementById("demo").innerHTML = 
+x.toPrecision() + "<br>" +
+x.toPrecision(2) + "<br>" +
+x.toPrecision(4) + "<br>" +
+c.toPrecision(6);
+//Result//
+9.656
+9.7
+9.656
+9.65600
+
+//The valueOf() Method//
+let bf = 123;
+document.getElementById("demo").innerHTML = 
+x.valueOf() + "<br>" +
+(123).valueOf() + "<br>" +
+(100 + 23).valueOf();
+//Result//
+123
+123
+123
+
+//The Number() Method//
+document.getElementById("demo").innerHTML = 
+  Number(true) + "<br>" +
+  Number(false) + "<br>" +
+  Number("10") + "<br>" + 
+  Number("  10") + "<br>" +
+  Number("10  ") + "<br>" +
+  Number(" 10  ") + "<br>" +
+  Number("10.33") + "<br>" + 
+  Number("10,33") + "<br>" +
+  Number("10 33") + "<br>" +
+  Number("John");
+//Result//
+1
+0
+10
+10
+10
+10
+10.33
+NaN
+NaN
+NaN
+
+//The Number() Method Used on Dates//
+let bg = new Date("2027-01-01");
+document.getElementById("demo").innerHTML = Number(bg);
+//Result//
+1798761600000
+
+//The parseInt() Method//
+document.getElementById("demo").innerHTML = 
+  parseInt("-10") + "<br>" +
+  parseInt("-10.33") + "<br>" +
+  parseInt("10") + "<br>" +
+  parseInt("10.33") + "<br>" +
+  parseInt("10 6") + "<br>" +  
+  parseInt("10 years") + "<br>" +  
+  parseInt("years 10");  
+//Result//
+-10
+-10
+10
+10
+10
+10
+NaN
+
+//The parseFloat() Method//
+document.getElementById("demo").innerHTML = 
+  parseFloat("10") + "<br>" +
+  parseFloat("10.33") + "<br>" +
+  parseFloat("10 6") + "<br>" +  
+  parseFloat("10 years") + "<br>" +
+  parseFloat("years 10");  
+//Result//
+10
+10.33
+10
+10
+NaN
+
+//The Number.isInteger() Method//
+document.getElementById("demo").innerHTML = 
+Number.isInteger(10) + "<br>" + 
+Number.isInteger(10.5);
+//Result//
+true
+false
+
+//The Number.isFinite() Method//
+let result1 = Number.isFinite(123);
+document.getElementById("demo").innerHTML = result1;
+//Result//
+true
+
+//The Number.isNaN() Method//
+let result2 = Number.isNaN(123);
+document.getElementById("demo").innerHTML = result2;
+//Result//
+false
+
+//The Number.isSafeInteger() Method//
+document.getElementById("demo").innerHTML = 
+Number.isSafeInteger(10) + "<br>" +
+Number.isSafeInteger(12345678901234567890);
+//Result//
+true
+false
+
+//The Number.parseFloat() Method//
+document.getElementById("demo").innerHTML = 
+Number.parseFloat("10") + "<br>" +
+Number.parseFloat("10.33") + "<br>" +
+Number.parseFloat("10 20 30") + "<br>" +
+Number.parseFloat("10 years") + "<br>" +
+Number.parseFloat("years 10");
+//Result//
+10
+10.33
+10
+10
+NaN
+
+//The Number.parseInt() Method//
+document.getElementById("demo").innerHTML = 
+  Number.parseInt("-10") + "<br>" +
+  Number.parseInt("-10.33") + "<br>" +
+  Number.parseInt("10") + "<br>" +
+  Number.parseInt("10.33") + "<br>" +
+  Number.parseInt("10 6") + "<br>" +  
+  Number.parseInt("10 years") + "<br>" +  
+  Number.parseInt("years 10"); 
+//Result//
+-10
+-10
+10
+10
+10
+10
+NaN
+
+//JavaScript Number Properties//
+//JavaScript EPSILON//
+let bh = Number.EPSILON;
+document.getElementById("demo").innerHTML = bh;
+//Result//
+2.220446049250313e-16
+
+//JavaScript MAX_VALUE//
+let bi = Number.MAX_VALUE;
+document.getElementById("demo").innerHTML = bi;
+//Result//
+1.7976931348623157e+308
+//value undefined//
+let bj = 6;
+document.getElementById("demo").innerHTML = x.MAX_VALUE;
+///Result//
+undefined
+
+//JavaScript MIN_VALUE//
+let bk = Number.MIN_VALUE;
+document.getElementById("demo").innerHTML = bk;
+//Rsult//
+5e-324
+
+//JavaScript MIN_SAFE_INTEGER//
+let bl = Number.MIN_SAFE_INTEGER;
+document.getElementById("demo").innerHTML = bk;
+//Result//
+-9007199254740991
+
+//JavaScript MAX_SAFE_INTEGER//
+let bm = Number.MAX_SAFE_INTEGER;
+document.getElementById("demo").innerHTML = bm;
+//Result//
+9007199254740991
+
+//JavaScript POSITIVE_INFINITY//
+let bn = Number.POSITIVE_INFINITY;
+document.getElementById("demo").innerHTML = bn;
+//Result//
+Infinity
+//returned on overflow//
+let bo = 1 / 0;
+document.getElementById("demo").innerHTML = bo;
+//Result//
+Infinity
+
+//JavaScript NEGATIVE_INFINITY//
+let bp = Number.NEGATIVE_INFINITY;
+document.getElementById("demo").innerHTML = bp;
+//Result//
+-Infinity
+//returned on overflow//
+let bq = -1 / 0;
+document.getElementById("demo").innerHTML = bq;
+//Result//
+-Infinity
+
+//JavaScript NaN - Not a Number//
+document.getElementById("demo").innerHTML = Number.NaN;
+//Result//
+NaN
+//arithmetic with a non-numeric string//
+documentu.getElementById("demo").innerHTML = 100 / "Apple";
+//Result//
+NaN
+
+//JavaScript Number Reference//
+/*
+Name---------------Description
+constructor       	Returns the function that created JavaScript's Number prototype
+EPSILON	            Returns the difference between 1 and the smallest number greater than 1
+isFinite()	        Checks whether a value is a finite number
+isInteger()	        Checks whether a value is an integer
+isNaN()	            Checks whether a value is Number.NaN
+isSafeInteger()	    Checks whether a value is a safe integer
+MAX_SAFE_INTEGER  	Returns the maximum safe integer in JavaScript.
+MIN_SAFE_INTEGER	  Returns the minimum safe integer in JavaScript
+MAX_VALUE	          Returns the largest number possible in JavaScript
+MIN_VALUE         	Returns the smallest number possible in JavaScript
+NaN	                Represents a "Not-a-Number" value
+NEGATIVE_INFINITY	  Represents negative infinity (returned on overflow)
+POSITIVE_INFINITY	  Represents infinity (returned on overflow)
+parseFloat()	      Parses a string an returns a number
+parseInt()	        Parses a string an returns a whole number
+prototype	          Allows you to add properties and methods to an object
+toExponential(x)	  Converts a number into an exponential notation
+toFixed(x)	        Formats a number with x numbers of digits after the decimal point
+toLocaleString()	  Converts a number into a string, based on the locale settings
+toPrecision(x)	    Formats a number to x length
+toString()	        Converts a number to a string
+valueOf()	          Returns the primitive value of a number
+*/
+
+//JavaScript Bitwise Operations//
