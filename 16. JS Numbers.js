@@ -733,3 +733,68 @@ Value of cb is: 101
 */
 
 //The ^= Operator//
+let cd = 100;
+cd ^= 5;
+document.getElementById("demo").innerHTML = "Value of cd is: " + cd;
+//Result//
+/*
+Value of cd is: 97
+*/
+
+//Binary Numbers//
+/*
+Binary Representation---------------Decimal value
+00000000000000000000000000000001	  1
+00000000000000000000000000000010	  2
+00000000000000000000000000000100	  4
+00000000000000000000000000001000	  8
+00000000000000000000000000010000	  16
+00000000000000000000000000100000	  32
+00000000000000000000000001000000	  64
+*/
+//the binary pattern//
+/*
+Binary Representation--------------Decimal value
+00000000000000000000000000000101	  5 (4 + 1)
+00000000000000000000000000001101	  13 (8 + 4 + 1)
+00000000000000000000000000101101	  45 (32 + 8 + 4 + 1)
+*/
+// the bitwise NOT of the number plus 1//
+/*
+Binary Representation---------------Decimal value
+00000000000000000000000000000101	  5
+11111111111111111111111111111011	  -5
+00000000000000000000000000000110	  6
+11111111111111111111111111111010	  -6
+00000000000000000000000000101000	  40
+11111111111111111111111111011000	  -40
+*/
+
+//Converting Decimal to Binary//
+document.getElementById("demo").innerHTML = dec2bin(-5);
+function dec2bin(dec) {return (dec >>> 0).toString(2);}
+//Result//
+11111111111111111111111111111011
+
+//Coverting Binary to Decimal//
+document.getElementById("demo").innerHTML = bin2dec(100);
+function bin2dec(bin) {return parseInt(bin,2).toString(10);}
+//Result//
+5
+
+//JavaScript BigInt//
+//JavaScript Accuracy//
+let ce = 999999999999999; // 15 digits
+let cf = 9999999999999999; // 16 digits
+document.getElementById("demo").innerHTML = "Accurate: " + ce + "<br>Inaccurate: " + cf;
+//Result//
+Accurate: 999999999999999
+Inaccurate: 10000000000000000
+
+//Numbers are 64-bits Floating Point//
+let cg = Number.MAX_SAFE_INTEGER;
+let ch = Number.MIN_SAFE_INTEGER;
+document.getElementById("demo").innerHTML = cg + "<br" +ch;
+//Result//
+9007199254740991
+-9007199254740991
