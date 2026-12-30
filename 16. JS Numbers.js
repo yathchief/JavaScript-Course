@@ -503,3 +503,233 @@ valueOf()	          Returns the primitive value of a number
 */
 
 //JavaScript Bitwise Operations//
+/*
+Operator-------Name-----------------Description
+&	             AND	                Sets each bit to 1 if both bits are 1
+|	              OR	                 Sets each bit to 1 if one of two bits is 1
+^           	XOR	                   Sets each bit to 1 if only one of two bits is 1
+~	            NOT	                    Inverts all the bits
+<<	    Zero fill left shift	        Shifts left by pushing zeros in from the right and let the leftmost bits fall off
+>>	   Signed right shift	            Shifts right by pushing copies of the leftmost bit in from the left, and let the rightmost bits fall off
+>>>	  Zero fill right shift	          Shifts right by pushing zeros in from the left, and let the rightmost bits fall off
+*/
+//Examples//
+/*
+Operation-------Result------Same as--------Result
+5 & 1         	1	        0101 & 0001	      0001
+5 | 1	          5	        0101 | 0001	      0101
+~ 5	            10	         ~0101	       1010
+5 << 1	        10	      0101 << 1     	 1010
+5 ^ 1	          4	        0101 ^ 0001	     0100
+5 >> 1	        2       	0101 >> 1	       0010
+5 >>> 1	        2       	0101 >>> 1	     0010
+*/
+//JavaScript Bitwise AND//
+//One bit example://
+/*
+Operation---Result
+0 & 0	      0
+0 & 1     	0
+1 & 0	      0
+1 & 1     	1
+*/
+//4 bits example://
+/*
+Operation-------Result
+1111 & 0000	    0000
+1111 & 0001   	0001
+1111 & 0010   	0010
+1111 & 0100   	0100
+*/
+
+//JavaScript Bitwise OR//
+//One bit example://
+/*
+Operation-----Result
+0 | 0	        0
+0 | 1	        1 
+1 | 0	        1
+1 | 1       	1
+*/
+//4 bits example://
+/*
+Operation---------Result
+1111 | 0000	      1111
+1111 | 0001	      1111
+1111 | 0010     	1111
+1111 | 0100	      1111
+*/
+
+//JavaScript Bitwise XOR//
+//One bit example://
+/*
+Operation---Result
+0 ^ 0	      0
+0 ^ 1     	1 
+1 ^ 0	      1
+1 ^ 1	      0 
+*/
+//4 bits example://
+/*
+Operation-------Result
+1111 ^ 0000	    1111
+1111 ^ 0001	    1110
+1111 ^ 0010	    1101
+1111 ^ 0100	    1011
+*/
+
+//JavaScript Bitwise AND (&)//
+/*
+Decimal-----Binary
+5	          00000000000000000000000000000101
+1	          00000000000000000000000000000001
+5 & 1	      00000000000000000000000000000001 (1)
+*/
+let br = 5 & 1;
+document.getElementById("demo").innerHTML = "5 AND 1 is " + br;
+//Result//
+/*
+5 AND 1 is 1
+*/
+
+//JavaScript Bitwise OR (|)//
+/*
+Decimal-----Binary
+5	          00000000000000000000000000000101
+1	          00000000000000000000000000000001
+5 | 1	      00000000000000000000000000000101 (5)
+*/
+let bs = 5 | 1;
+document.getElementById("demo").innerHTML = "5 OR 1 is " + bs;
+//Result//
+/*
+5 OR 1 is 5
+*/
+
+//JavaScript Bitwise XOR (^)//
+/*
+Decimal---Binary
+5	        00000000000000000000000000000101
+1	        00000000000000000000000000000001
+5 ^ 1	    00000000000000000000000000000100 (4)
+*/
+let bt = 5 ^ 1;
+document.getElementById("demo").innerHTML = "5 XOR 1 is " + bt;
+//Result//
+/*
+5 XOR 1 is 4
+*/
+
+//JavaScript Bitwise NOT (~)//
+/*
+Decimal----Binary
+5	        00000000000000000000000000000101
+~5	      11111111111111111111111111111010 (-6)
+*/
+let bu = ~ 5;
+document.getElementById("demo").innerHTML = "NOT 5 is " + bu;
+//Result//
+/*
+NOT 5 is -6
+*/
+
+//JavaScript (Zero Fill) Bitwise Left Shift (<<)//
+/*
+
+Decimal---Binary
+5	        00000000000000000000000000000101
+5 << 1	  00000000000000000000000000001010 (10)
+*/
+document.getElementById("demo").innerHTML = 5 << 1;
+//Result//
+10
+
+//JavaScript (Sign Preserving) Bitwise Right Shift (>>)//
+/*
+Decimal-----Binary
+-5	        11111111111111111111111111111011
+-5 >> 1	    11111111111111111111111111111101 (-3)
+*/
+let bv = -5 >> 1;
+document.getElementById("demo").innerHTML = "-5 signed shift right 1 is " + bv;
+//Resutl//
+/*
+-5 signed shift right 1 is -3
+*/
+
+//JavaScript (Zero Fill) Right Shift (>>>)//
+/*
+
+Decimal-----Binary
+5	          00000000000000000000000000000101
+5 >>> 1	    00000000000000000000000000000010 (2)
+*/
+let bw = 5 >>> 1;
+document.getElementById("demo").innerHTML = "5 shifted right is " + bw;
+//Result//
+/*
+5 shifted right is 2
+*/
+
+//Shift Assignment Operators//
+/*
+Operator----Example-----Same As
+<<=	        x <<= y	    x = x << y
+>>=	        x >>= y	    x = x >> y
+>>>=	      x >>>= y	  x = x >>> y
+*/
+
+//The <<= Operator//
+let bx = -100;
+bx <<= 5;
+document.getElementById("demo").innerHTML = "Value of bx is: " + bx;
+//Result//
+/*
+Value of bx is: -3200
+*/
+
+//The >>= Operator//
+let by = -100;
+by >>= 5;
+document.getElementById("demo").innerHTML = "Value of by is: " + by;
+//Result//
+/*
+Value of x is: -4
+*/
+
+//The >>>= Operator//
+let bz = -100;
+bz >>>= 5;
+document.getElementById("demo").innerHTML = "Value of x is: " + bz;
+//Result//
+/*
+Value of bz is: 134217724
+*/
+
+//Bitwise Assignment Operators//
+/*
+Operator-----Example----Same As
+&=	        x &= y	    x = x & y
+^=	        x ^= y	    x = x ^ y
+|=	        x |= y    	x = x | y
+*/
+
+//The &= Operator//
+let ca = 100;
+ca &= 5;
+document.getElementById("demo").innerHTML = "Value of ca is: " + ca;
+//Result//
+/*
+Value of ca is: 4
+*/
+
+//The |= Operator//
+let cb = 100;
+cb |= 5;
+document.getElementById("demo").innerHTML = "Value of cb is: " + cb;
+//Result//
+/*
+Value of cb is: 101
+*/
+
+//The ^= Operator//
