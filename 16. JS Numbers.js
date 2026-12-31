@@ -798,3 +798,26 @@ document.getElementById("demo").innerHTML = cg + "<br" +ch;
 //Result//
 9007199254740991
 -9007199254740991
+//Integers bigger than Number.MAX_SAFE_INTEGER will lose precision//
+let ci = 9007199254740991;
+let cj = x + 10;
+document.getElementById("demo").innerHTML = ci + "<br>" + cj;
+//Result//
+9007199254740991
+9007199254741000
+//Integers less than Number.MIN_SAFE_INTEGER will lose precision//
+let ck = -9007199254740991;
+let cl = ck - 10;
+document.getElementById("demo").innerHTML = ck + "<br>" + cl;
+//Result//
+-9007199254740991
+-9007199254741000
+
+//How to Create a BigInt//
+let cm = 9999999999999999n;
+let cn = BigInt("9999999999999999");
+document.getElementById("demo").innerHTML = cm + "<br>" + cn;
+//Result//
+9999999999999999
+9999999999999999
+
