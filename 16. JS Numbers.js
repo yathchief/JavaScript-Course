@@ -820,4 +820,15 @@ document.getElementById("demo").innerHTML = cm + "<br>" + cn;
 //Result//
 9999999999999999
 9999999999999999
+//up to 15 digits//
+let co = BigInt(9999999999999999);
+document.getElementById("demo").innerHTML = "Inaccurate:" + co;
+//Result//
+Inaccurate: 10000000000000000
 
+//BigInt is a JavaScript Datatype//
+let cp = BigInt("9999999999999999");
+let type = typeof cp;
+document.getElementById("demo").innerHTML = type;
+//Result//
+bigint
