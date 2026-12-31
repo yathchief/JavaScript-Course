@@ -832,3 +832,95 @@ let type = typeof cp;
 document.getElementById("demo").innerHTML = type;
 //Result//
 bigint
+
+//Arithmetic Operators//
+let cq = 9007199254740995n;
+let cr = 9007199254740995n;
+let cs = cq * cr;
+document.getElementById("demo").innerHTML = cs;
+//Result//
+81129638414606735738984533590025
+
+//Mixing BigInt and Numbers//
+let ct = 10n;
+let cu = 5;
+let cv = Number(ct) + cu;
+document.getElementById("demo").innerHTML = "Sum of ct and cu is: " + cv;
+//Result//
+/*
+Sum of ct and cu is: 15
+*/
+
+//BigInt / Number Conversions//
+let largeNumber = BigInt("12345678901234567890");
+let num = Number(largeNumber);
+document.getElementById("demo").innerHTML = num;
+//Result//
+12345678901234567000
+
+//BigInt Decimals//
+let cw = 5n;
+let cy = Number(cw) / 2;
+document.getElementById("demo").innerHTML = cy;
+//Result//
+2.5
+
+//Comparison Operators//
+let cz = (10n > 5n);
+let da = (10n === 10);
+let db = (10n == 10);
+document.getElementById("demo").innerHTML = cz + "," + da + "," + db;
+//Result//
+true,false,true
+
+//Bitwise Operators//
+let dc = 5n ; // 0101
+let dd = 3n; // 0011
+let de = (dc & dd); // 1n (0001)
+let df = (dc | dd);  // 7n (0111)
+let dg = (dc ^ dd);  // 6n (0110)
+let dh = (~dc);   // -6n
+document.getElementById("demo").innerHTML = de + "," + df + "," + dg + "," + dh;
+//Result//
+1,7,6,-6
+
+//Bitwise Shift Operators//
+let big = 10n; // (1010n)
+let di = (big << 2n);  // 40n (101000)
+let dj = (big >> 1n);  // 5n  (0101)
+document.getElementById("demo").innerHTML = di + "<br>" + dj;
+//Result//
+40
+5
+
+//BigInt Hex, Octal and Binary//
+let num1 = 256n;
+let oct = 0o400n;
+let hex = 0x100n;
+let bin = 0b100000000n;
+document.getElementById("demo").innerHTML = num1 + "<br>" + oct + "<br>" + hex + "<br>" + bin; 
+//Result//
+256
+256
+256
+256
+let hex1 = 0x20000000000003n;
+let oct1 = 0o400000000000000003n;
+let bin1 = 0b100000000000000000000000000000000000000000000000000011n;
+document.getElementById("demo").innerHTML = hex1 + "<br>" + oct1 + "<br>" + bin1; 
+//Result//
+9007199254740995
+9007199254740995
+9007199254740995
+
+//Precision Curiosity//
+// is true !!!//
+let dk = 9007199254740992 === 9007199254740993;
+document.getElementById("demo").innerHTML = dk;
+//Result//
+true
+// is false !!!//
+let dl = 9007199254740992n === 9007199254740993n;
+document.getElementById("demo").innerHTML = dl;
+//Result//
+false
